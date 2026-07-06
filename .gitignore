@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# builds
+dist/
+**/dist/
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.test.local.example
+
+# logs
+*.log
+*.err.log
+vite-dev*.log
+
+# hardhat
+contract/artifacts/
+contract/cache/
+contract/fhevmTemp/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# vercel
+.vercel/
